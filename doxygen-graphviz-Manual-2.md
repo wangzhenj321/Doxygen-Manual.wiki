@@ -10,7 +10,7 @@
 
 ## 3. 生成函数调用图
 
-#### 下载并安装以下两种工具
+#### (1) 下载并安装以下两种工具
 
 [doxygen](http://www.stack.nl/~dimitri/doxygen/index.html) & [graphviz](http://www.graphviz.org/)
 
@@ -19,7 +19,7 @@
 如果安装过程中弹出“打不开 XXX，因为它来自身份不明的开发者”请进入如下网址寻找解决办法：
 http://jingyan.baidu.com/article/f71d60377960651ab741d140.html
 
-#### 运行DoxyWizard，弹出Doxygen配置界面
+#### (2) 运行DoxyWizard，弹出Doxygen配置界面
 
 [[]]
 
